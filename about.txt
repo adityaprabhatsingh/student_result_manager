@@ -1,0 +1,10 @@
+conditional -implement a logic
+loops-menu system
+dictionary- store
+
+
+teache:
+add student 
+view all student 
+check result
+exit if work done 
